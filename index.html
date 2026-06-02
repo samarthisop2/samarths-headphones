@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Samarth's Headphone Store — A curated catalog of 2,000+ premium headphones from the world's finest audio brands. Cinematic sound, engineered comfort, and noise cancellation that disappears." />
+  <meta name="theme-color" content="#0a0a0c" />
+  <title>Samarth's Headphone Store — Engineering Silence. Designing Sound.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+</head>
+<body>
+  <!-- ====================== TOP NAV ====================== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a href="#home" class="brand" aria-label="Samarth's Headphone Store">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 3C9.4 3 4 8.4 4 15v9a3 3 0 0 0 3 3h2a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2H7v0c0-5 4-9 9-9s9 4 9 9v0h-2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2a3 3 0 0 0 3-3v-9c0-6.6-5.4-12-12-12Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Samarth's</span>
+          <span class="brand__sub">Headphone Store</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#compare">Compare</a>
+        <a href="#proof">Reviews</a>
+        <a href="#tech">Technology</a>
+        <a href="#contact">Support</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open cart" title="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 6h15l-1.5 9H8z"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M6 6L5 3H2"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" title="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================== HERO ====================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__orb hero__orb--a"></div>
+      <div class="hero__orb hero__orb--b"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          New · Reference Series 2026
+        </span>
+        <h1 class="hero__title">
+          Engineering<br />
+          <span class="grad">Silence.</span> Designing<br />
+          <span class="grad-alt">Sound.</span>
+        </h1>
+        <p class="hero__lede">
+          A curated catalog of <strong>2,000+ reference-grade headphones</strong> from ten of the world's most respected audio houses. Hand-picked. Honestly priced. Shipped worldwide.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#shop">
+            Explore the Catalog
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#tech">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Watch the Film
+          </a>
+        </div>
+
+        <ul class="hero__stats" role="list">
+          <li><strong>2,000+</strong><span>Models in stock</span></li>
+          <li><strong>10</strong><span>Reference brands</span></li>
+          <li><strong>4.9★</strong><span>Customer rating</span></li>
+          <li><strong>30-day</strong><span>Risk-free returns</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card">
+          <div class="hero__photo">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=900&q=80&auto=format&fit=crop" alt="" loading="eager" onerror="this.style.display='none';this.parentElement.classList.add('hero__photo--fallback')" />
+          </div>
+          <div class="hero__chip hero__chip--a">
+            <span class="dot"></span> Adaptive ANC
+          </div>
+          <div class="hero__chip hero__chip--b">
+            <span class="dot"></span> 40h Battery
+          </div>
+          <div class="hero__chip hero__chip--c">
+            <span class="dot"></span> Hi-Res Audio
+          </div>
+        </div>
+
+        <div class="hero__meta">
+          <div class="meta-row"><span>Driver</span><b>40mm Beryllium</b></div>
+          <div class="meta-row"><span>Frequency</span><b>4 Hz – 40 kHz</b></div>
+          <div class="meta-row"><span>Weight</span><b>250 g</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== MARQUEE ====================== -->
+  <section class="marquee" aria-label="Featured brands">
+    <div class="marquee__track">
+      <span>Sony</span><span>Bose</span><span>Apple</span><span>Sennheiser</span>
+      <span>Audio-Technica</span><span>Beyerdynamic</span><span>AKG</span><span>Bang &amp; Olufsen</span>
+      <span>JBL</span><span>Beats</span>
+      <span>Sony</span><span>Bose</span><span>Apple</span><span>Sennheiser</span>
+      <span>Audio-Technica</span><span>Beyerdynamic</span><span>AKG</span><span>Bang &amp; Olufsen</span>
+      <span>JBL</span><span>Beats</span>
+    </div>
+  </section>
+
+  <!-- ====================== BENEFITS ====================== -->
+  <section class="benefits" id="tech">
+    <div class="container">
+      <header class="section-head">
+        <span class="section-eyebrow">Why reference-grade</span>
+        <h2 class="section-title">Built for listeners who notice the difference.</h2>
+        <p class="section-sub">Every model we stock is chosen for one reason — when you put it on, the music changes.</p>
+      </header>
+
+      <div class="benefit-grid">
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9"/><path d="M3 12h6M15 12h6M12 3v6M12 15v6"/></svg>
+          </div>
+          <h3>Active Noise Cancellation</h3>
+          <p>Adaptive feedforward + feedback ANC mics sample your environment 48,000 times per second, then sculpt a perfect cone of silence around your ears.</p>
+          <span class="benefit__tag">−42 dB typical attenuation</span>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3>Studio-grade Drivers</h3>
+          <p>Beryllium-coated diaphragms, bio-cellulose cones, and planar-magnetic arrays deliver a frequency response that lives up to the recording.</p>
+          <span class="benefit__tag">4 Hz – 40 kHz Hi-Res certified</span>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>
+          </div>
+          <h3>All-day Comfort</h3>
+          <p>Memory-foam earcups wrapped in protein leather. Clamp force tuned across 1,200 head-shapes so they disappear the moment you put them on.</p>
+          <span class="benefit__tag">250 g · 8h+ listening</span>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11v2M11 11v2M15 11v2"/></svg>
+          </div>
+          <h3>Marathon Battery</h3>
+          <p>Up to 60 hours on a single charge. A 10-minute top-up buys you 8 more hours. USB-C fast charge, plus wireless Qi on flagship models.</p>
+          <span class="benefit__tag">Up to 60 h playback</span>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 0 1 14 0"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Spatial Audio</h3>
+          <p>Head-tracked Dolby Atmos and Sony 360 Reality Audio place you inside the mix — a cathedral, a club, a console — wherever the artist intended.</p>
+          <span class="benefit__tag">Dolby Atmos · 360 RA</span>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          </div>
+          <h3>Honest Engineering</h3>
+          <p>Recycled aluminium yokes, replaceable earpads, firmware updates for years. We don't believe in planned obsolescence — we believe in great sound.</p>
+          <span class="benefit__tag">5-year warranty</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== SHOP ====================== -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <header class="section-head section-head--row">
+        <div>
+          <span class="section-eyebrow">The Catalog</span>
+          <h2 class="section-title">2,000 headphones. Honest specs. Real prices.</h2>
+        </div>
+        <a href="#shop" class="link-arrow" id="catalogTotal">Loading catalog…</a>
+      </header>
+
+      <!-- Search + filter bar -->
+      <div class="toolbar">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" placeholder="Search 2,000+ headphones — try 'Sony ANC', 'Bose over-ear', 'studio'…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" aria-label="Clear search">×</button>
+        </div>
+
+        <div class="filters">
+          <select id="brandFilter" aria-label="Filter by brand">
+            <option value="">All brands</option>
+          </select>
+          <select id="typeFilter" aria-label="Filter by type">
+            <option value="">All types</option>
+            <option value="Over-ear">Over-ear</option>
+            <option value="On-ear">On-ear</option>
+            <option value="In-ear">In-ear (Earbuds)</option>
+            <option value="True Wireless">True Wireless</option>
+            <option value="Studio">Studio / Open-back</option>
+          </select>
+          <select id="priceFilter" aria-label="Filter by price">
+            <option value="">Any price</option>
+            <option value="0-100">Under $100</option>
+            <option value="100-300">$100 – $300</option>
+            <option value="300-600">$300 – $600</option>
+            <option value="600-1500">$600 – $1,500</option>
+            <option value="1500-99999">$1,500 +</option>
+          </select>
+          <select id="sortBy" aria-label="Sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low → high</option>
+            <option value="price-desc">Price: high → low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="shop__meta">
+        <span id="resultsCount">—</span>
+        <span class="shop__hint">Tip: type a brand, model number, or feature.</span>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="loadmore">
+        <button class="btn btn--ghost" id="loadMoreBtn">Load more</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== COMPARE ====================== -->
+  <section class="compare" id="compare">
+    <div class="container">
+      <header class="section-head">
+        <span class="section-eyebrow">Side by side</span>
+        <h2 class="section-title">Three flagships, one decision.</h2>
+        <p class="section-sub">The three pairs that defined this year. Pick the one that matches the way you listen.</p>
+      </header>
+
+      <div class="compare__grid">
+        <article class="cmp">
+          <div class="cmp__head">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80&auto=format&fit=crop'" />
+            <span class="badge">Over-ear ANC</span>
+          </div>
+          <h3>Sony WH-1000XM5</h3>
+          <p class="cmp__price">$399.00</p>
+          <ul class="cmp__specs">
+            <li><span>Driver</span><b>30mm dynamic</b></li>
+            <li><span>ANC</span><b>Adaptive · 8 mics</b></li>
+            <li><span>Battery</span><b>30 h (ANC on)</b></li>
+            <li><span>Codecs</span><b>LDAC · AAC · SBC</b></li>
+            <li><span>Weight</span><b>250 g</b></li>
+          </ul>
+          <button class="btn btn--outline" data-quick="Sony WH-1000XM5">Add to cart</button>
+        </article>
+
+        <article class="cmp cmp--featured">
+          <div class="cmp__head">
+            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop'" />
+            <span class="badge badge--gold">Most loved</span>
+          </div>
+          <h3>Bose QuietComfort Ultra</h3>
+          <p class="cmp__price">$429.00</p>
+          <ul class="cmp__specs">
+            <li><span>Driver</span><b>35mm dynamic</b></li>
+            <li><span>ANC</span><b>Immersive Audio</b></li>
+            <li><span>Battery</span><b>24 h (18 h Immersive)</b></li>
+            <li><span>Codecs</span><b>aptX Adaptive · AAC</b></li>
+            <li><span>Weight</span><b>253 g</b></li>
+          </ul>
+          <button class="btn btn--primary" data-quick="Bose QuietComfort Ultra">Add to cart</button>
+        </article>
+
+        <article class="cmp">
+          <div class="cmp__head">
+            <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80&auto=format&fit=crop'" />
+            <span class="badge">Premium ANC</span>
+          </div>
+          <h3>Apple AirPods Max</h3>
+          <p class="cmp__price">$549.00</p>
+          <ul class="cmp__specs">
+            <li><span>Driver</span><b>40mm Apple-designed</b></li>
+            <li><span>ANC</span><b>Adaptive Transparency</b></li>
+            <li><span>Battery</span><b>20 h (ANC on)</b></li>
+            <li><span>Codecs</span><b>AAC · Lossless (USB-C)</b></li>
+            <li><span>Weight</span><b>385 g</b></li>
+          </ul>
+          <button class="btn btn--outline" data-quick="Apple AirPods Max">Add to cart</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PROOF ====================== -->
+  <section class="proof" id="proof">
+    <div class="container">
+      <header class="section-head">
+        <span class="section-eyebrow">What people are saying</span>
+        <h2 class="section-title">Trusted by creators, journalists, and 14,000+ listeners.</h2>
+      </header>
+
+      <div class="press">
+        <div class="press__logo">WIRED</div>
+        <div class="press__logo">The Verge</div>
+        <div class="press__logo">WHAT HI-FI?</div>
+        <div class="press__logo">GQ</div>
+        <div class="press__logo">Forbes</div>
+        <div class="press__logo">TechCrunch</div>
+      </div>
+
+      <div class="reviews">
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>“The reference store for anyone serious about audio. I bought my Sony WH-1000XM5 here last year and just picked up a Sennheiser HD 800 S this month. Shipping, packaging, prices — all flawless.”</p>
+          <footer><b>Aarav M.</b><span>Verified buyer · Mumbai</span></footer>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>“Real, honest specifications. Real, honest prices. No marketing fluff. Samarth's is now my go-to when friends ask where to buy.”</p>
+          <footer><b>Priya R.</b><span>Verified buyer · Bengaluru</span></footer>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>“The catalog is genuinely overwhelming (in the best way). The compare feature helped me settle on the Bose QC Ultra over the Sony. Zero regrets.”</p>
+          <footer><b>Daniel K.</b><span>Verified buyer · Berlin</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CTA ====================== -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <div>
+        <h2>Your next reference pair is one click away.</h2>
+        <p>Free worldwide shipping over $99. 30-day in-home audition. 5-year warranty on every flagship.</p>
+      </div>
+      <div class="cta__buttons">
+        <a class="btn btn--primary" href="#shop">Browse the catalog</a>
+        <a class="btn btn--ghost" href="#contact">Talk to a specialist</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CONTACT ====================== -->
+  <section class="contact" id="contact">
+    <div class="container contact__grid">
+      <div>
+        <span class="section-eyebrow">Support</span>
+        <h2 class="section-title">Talk to a real person.</h2>
+        <p>Email us, call us, or drop into the studio. We answer in under 2 hours during business days.</p>
+        <ul class="contact__list">
+          <li><b>Email</b><span>hello@samarthsheadphones.example</span></li>
+          <li><b>Phone</b><span>+91 80 0000 0000</span></li>
+          <li><b>Studio</b><span>Indiranagar, Bengaluru, India</span></li>
+        </ul>
+      </div>
+      <form class="contact__form" onsubmit="event.preventDefault(); alert('Thanks — we\\'ll be in touch within 2 hours.')">
+        <label>Full name<input type="text" required placeholder="Your name" /></label>
+        <label>Email<input type="email" required placeholder="you@example.com" /></label>
+        <label>How can we help?<textarea rows="4" placeholder="Tell us what you're looking for…"></textarea></label>
+        <button class="btn btn--primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Samarth's</span>
+        <span class="brand__sub">Headphone Store</span>
+        <p>Engineering silence. Designing sound. Shipping worldwide since 2024.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#shop">All headphones</a>
+        <a href="#shop">By brand</a>
+        <a href="#compare">Compare flagships</a>
+        <a href="#shop">New arrivals</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#contact">Contact us</a>
+        <a href="#contact">Shipping &amp; returns</a>
+        <a href="#contact">5-year warranty</a>
+        <a href="#contact">Repair service</a>
+      </div>
+      <div>
+        <h4>Stay in tune</h4>
+        <p class="muted">Get one thoughtful email a month. No spam, ever.</p>
+        <form class="news" onsubmit="event.preventDefault(); this.reset(); alert('Subscribed — talk soon.')">
+          <input type="email" placeholder="you@example.com" required />
+          <button class="btn btn--primary" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Samarth's Headphone Store. All rights reserved.</span>
+      <span>Made with care · Hosted free on the open web.</span>
+    </div>
+  </footer>
+
+  <!-- ====================== CART DRAWER ====================== -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <div class="drawer__panel" role="dialog" aria-label="Shopping cart">
+      <header class="drawer__head">
+        <h3>Your cart</h3>
+        <button class="icon-btn" data-close aria-label="Close cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M6 18L18 6"/></svg>
+        </button>
+      </header>
+
+      <div class="drawer__items" id="cartItems"></div>
+
+      <footer class="drawer__foot">
+        <div class="drawer__row">
+          <span>Subtotal</span><b id="cartSubtotal">$0.00</b>
+        </div>
+        <div class="drawer__row drawer__row--muted">
+          <span>Shipping</span><b>Calculated at checkout</b>
+        </div>
+        <div class="drawer__row drawer__row--big">
+          <span>Total</span><b id="cartTotal">$0.00</b>
+        </div>
+        <button class="btn btn--primary btn--block" id="checkoutBtn">Checkout securely</button>
+        <button class="btn btn--ghost btn--block" data-close>Continue shopping</button>
+      </footer>
+    </div>
+  </aside>
+
+  <!-- ====================== CHECKOUT MODAL ====================== -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-label="Checkout">
+      <header class="modal__head">
+        <h3>Checkout</h3>
+        <button class="icon-btn" data-close aria-label="Close checkout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M6 18L18 6"/></svg>
+        </button>
+      </header>
+
+      <form class="checkout" id="checkoutForm">
+        <div class="checkout__step">
+          <h4>1 · Contact</h4>
+          <div class="form-grid">
+            <label>Full name<input type="text" required name="name" placeholder="Your name" /></label>
+            <label>Email<input type="email" required name="email" placeholder="you@example.com" /></label>
+            <label class="full">Phone<input type="tel" required name="phone" placeholder="+1 555 000 0000" /></label>
+          </div>
+        </div>
+
+        <div class="checkout__step">
+          <h4>2 · Shipping</h4>
+          <div class="form-grid">
+            <label class="full">Address<input type="text" required name="address" placeholder="123 Music Lane" /></label>
+            <label>City<input type="text" required name="city" placeholder="City" /></label>
+            <label>Postal code<input type="text" required name="zip" placeholder="000 000" /></label>
+            <label class="full">Country
+              <select name="country" required>
+                <option>India</option><option>United States</option><option>United Kingdom</option>
+                <option>Germany</option><option>Japan</option><option>Singapore</option>
+                <option>Canada</option><option>Australia</option><option>UAE</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="checkout__step">
+          <h4>3 · Payment (demo)</h4>
+          <p class="muted">This is a portfolio demo — no real card is charged. Use any test details.</p>
+          <div class="form-grid">
+            <label class="full">Card number<input type="text" inputmode="numeric" placeholder="4242 4242 4242 4242" required /></label>
+            <label>Expiry<input type="text" placeholder="MM / YY" required /></label>
+            <label>CVC<input type="text" inputmode="numeric" placeholder="123" required /></label>
+          </div>
+        </div>
+
+        <div class="checkout__summary">
+          <div class="drawer__row drawer__row--big"><span>Order total</span><b id="checkoutTotal">$0.00</b></div>
+          <button class="btn btn--primary btn--block" type="submit">Place order</button>
+          <p class="muted small">By placing this order you agree to our (demo) terms. You will receive a confirmation email.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====================== ORDER SUCCESS ====================== -->
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel modal__panel--success" role="dialog" aria-label="Order placed">
+      <div class="success">
+        <div class="success__check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h3>Order placed</h3>
+        <p>Your reference pair is on its way. We've sent the details to your inbox.</p>
+        <p class="muted small">Order #<span id="orderId">—</span></p>
+        <button class="btn btn--primary" data-close>Back to the store</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== TOAST ====================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
